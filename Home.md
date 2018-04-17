@@ -1,4 +1,4 @@
 Welcome to the cion wiki!
 
 
-[Test](Test.md)
+[Test2](Test.md)
